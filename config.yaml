@@ -1,0 +1,5 @@
+provider: custom
+base_url: "https://api.featherless.ai/v1"
+api_key: "rc_32935af1f077094a8bfa7923424b2bbc216fb4d7a0affeafc29e5abaf0f7f3e1"
+model: "Qwen/Qwen3-Coder-Next"
+context_length: 64000
